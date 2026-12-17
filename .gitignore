@@ -1,0 +1,22 @@
+# Archivos generados por Android Studio y Gradle
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Paquetes compilados
+*.apk
+*.aab
+
+# Configuración local de herramientas
+.claude/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

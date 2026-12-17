@@ -1,0 +1,7 @@
+Tipo;Fecha;Valor;Categoria;Descripcion;Metodo
+INGRESO;18/09/2026;3000000;Salario;Pago mensual;Transferencia
+INGRESO;25/09/2026;500000;Venta;Venta de bicicleta;Efectivo
+GASTO;18/09/2026;25000;Alimentación;Almuerzo;Tarjeta débito
+GASTO;20/09/2026;600000;Vivienda;Arriendo;Transferencia
+GASTO;21/09/2026;80000;Transporte;Gasolina;Tarjeta crédito
+GASTO;22/09/2026;150000;Mercado;"Pan; leche y café";Efectivo
